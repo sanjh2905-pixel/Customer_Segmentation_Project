@@ -1,0 +1,5 @@
+Cluster,Customer_Count,Recency_Mean,Recency_Median,Frequency_Mean,Frequency_Median,Monetary_Mean,Monetary_Median,Customer_Percentage
+0,713,12.17,8.0,13.75,10.0,8088.02,3722.82,16.44
+1,1622,181.51,174.5,1.32,1.0,341.0,296.09,37.39
+2,837,17.7,17.0,2.19,2.0,557.32,480.31,19.29
+3,1166,71.64,57.0,4.08,4.0,1801.78,1345.2,26.88
